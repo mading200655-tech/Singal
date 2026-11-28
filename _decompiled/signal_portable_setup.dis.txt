@@ -1,0 +1,1642 @@
+  0           0 RESUME                   0
+
+  6           2 LOAD_CONST               0 ('Installer for the portable (no-Signal-install) add-on of CrossBorder Desk.\n\nThis installer only copies files. It never writes to the registry, never\ncreates shortcuts, and never installs Signal Desktop. The Signal runtime is\nalready bundled inside the payload folder.\n')
+              4 STORE_NAME               0 (__doc__)
+
+  7           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (('annotations',))
+             10 IMPORT_NAME              1 (__future__)
+             12 IMPORT_FROM              2 (annotations)
+             14 STORE_NAME               2 (annotations)
+             16 POP_TOP
+
+  8          18 LOAD_CONST               1 (0)
+             20 LOAD_CONST               3 (None)
+             22 IMPORT_NAME              3 (os)
+             24 STORE_NAME               3 (os)
+
+  9          26 LOAD_CONST               1 (0)
+             28 LOAD_CONST               3 (None)
+             30 IMPORT_NAME              4 (shutil)
+             32 STORE_NAME               4 (shutil)
+
+ 10          34 LOAD_CONST               1 (0)
+             36 LOAD_CONST               3 (None)
+             38 IMPORT_NAME              5 (sys)
+             40 STORE_NAME               5 (sys)
+
+ 11          42 LOAD_CONST               1 (0)
+             44 LOAD_CONST               3 (None)
+             46 IMPORT_NAME              6 (time)
+             48 STORE_NAME               6 (time)
+
+ 12          50 LOAD_CONST               1 (0)
+             52 LOAD_CONST               3 (None)
+             54 IMPORT_NAME              7 (tkinter)
+             56 STORE_NAME               8 (tk)
+
+ 13          58 LOAD_CONST               1 (0)
+             60 LOAD_CONST               4 (('Path',))
+             62 IMPORT_NAME              9 (pathlib)
+             64 IMPORT_FROM             10 (Path)
+             66 STORE_NAME              10 (Path)
+             68 POP_TOP
+
+ 14          70 LOAD_CONST               1 (0)
+             72 LOAD_CONST               5 (('messagebox',))
+             74 IMPORT_NAME              7 (tkinter)
+             76 IMPORT_FROM             11 (messagebox)
+             78 STORE_NAME              11 (messagebox)
+             80 POP_TOP
+
+ 15          82 LOAD_CONST               6 ('CrossBorder Desk · Signal 便携插件')
+             84 STORE_NAME              12 (APP_NAME)
+
+ 16          86 LOAD_CONST               7 ('1.1.0')
+             88 STORE_NAME              13 (VERSION)
+
+ 17          90 PUSH_NULL
+             92 LOAD_NAME               10 (Path)
+             94 LOAD_NAME                3 (os)
+             96 LOAD_ATTR               28 (environ)
+            116 LOAD_ATTR               31 (NULL|self + get)
+            136 LOAD_CONST               8 ('LOCALAPPDATA')
+            138 PUSH_NULL
+            140 LOAD_NAME               10 (Path)
+            142 LOAD_ATTR               32 (home)
+            162 CALL                     0
+            170 LOAD_CONST               9 ('AppData')
+            172 BINARY_OP               11 (/)
+            176 LOAD_CONST              10 ('Local')
+            178 BINARY_OP               11 (/)
+            182 CALL                     2
+            190 CALL                     1
+            198 STORE_NAME              17 (BASE)
+
+ 18         200 LOAD_NAME               17 (BASE)
+            202 LOAD_CONST              11 ('Programs')
+            204 BINARY_OP               11 (/)
+            208 LOAD_CONST              12 ('CrossBorderDesk')
+            210 BINARY_OP               11 (/)
+            214 LOAD_CONST              13 ('plugins')
+            216 BINARY_OP               11 (/)
+            220 LOAD_CONST              14 ('signal')
+            222 BINARY_OP               11 (/)
+            226 STORE_NAME              18 (TARGET)
+
+ 19         228 LOAD_CONST              27 (('rel', 'str', 'return', 'Path'))
+            230 LOAD_CONST              15 (<code object bundled at 0x000001F1F4414D50, file "signal_portable_setup.py", line 19>)
+            232 MAKE_FUNCTION            4 (annotations)
+            234 STORE_NAME              19 (bundled)
+
+ 22         236 LOAD_CONST              28 ((False,))
+            238 LOAD_CONST              29 (('silent', 'bool', 'return', 'bool'))
+            240 LOAD_CONST              16 (<code object install at 0x000001F1F421E130, file "signal_portable_setup.py", line 22>)
+            242 MAKE_FUNCTION            5 (defaults, annotations)
+            244 STORE_NAME              20 (install)
+
+ 48         246 LOAD_CONST              28 ((False,))
+            248 LOAD_CONST              29 (('silent', 'bool', 'return', 'bool'))
+            250 LOAD_CONST              17 (<code object uninstall at 0x000001F1F447CC70, file "signal_portable_setup.py", line 48>)
+            252 MAKE_FUNCTION            5 (defaults, annotations)
+            254 STORE_NAME              21 (uninstall)
+
+ 59         256 LOAD_CONST               1 (0)
+            258 LOAD_CONST               3 (None)
+            260 IMPORT_NAME             22 (math)
+            262 STORE_NAME              22 (math)
+
+ 61         264 LOAD_CONST              18 ('#0f2f57')
+            266 STORE_NAME              23 (BANNER)
+
+ 62         268 LOAD_CONST              19 ('#2563eb')
+            270 STORE_NAME              24 (ACCENT)
+
+ 63         272 LOAD_CONST              20 ('#1f9d55')
+            274 STORE_NAME              25 (SUCCESS)
+
+ 64         276 LOAD_CONST              21 ('#1f2937')
+            278 STORE_NAME              26 (TEXT)
+
+ 65         280 LOAD_CONST              22 ('#6b7280')
+            282 STORE_NAME              27 (MUTED)
+
+ 68         284 PUSH_NULL
+            286 LOAD_BUILD_CLASS
+            288 LOAD_CONST              23 (<code object Wizard at 0x000001F1F4414EA0, file "signal_portable_setup.py", line 68>)
+            290 MAKE_FUNCTION            0
+            292 LOAD_CONST              24 ('Wizard')
+            294 CALL                     2
+            302 STORE_NAME              28 (Wizard)
+
+220         304 LOAD_CONST              30 (('return', 'None'))
+            306 LOAD_CONST              25 (<code object main at 0x000001F1F43FD990, file "signal_portable_setup.py", line 220>)
+            308 MAKE_FUNCTION            4 (annotations)
+            310 STORE_NAME              29 (main)
+
+226         312 LOAD_NAME               30 (__name__)
+            314 LOAD_CONST              26 ('__main__')
+            316 COMPARE_OP              40 (==)
+            320 POP_JUMP_IF_FALSE        8 (to 338)
+
+227         322 PUSH_NULL
+            324 LOAD_NAME               29 (main)
+            326 CALL                     0
+            334 POP_TOP
+            336 RETURN_CONST             3 (None)
+
+226     >>  338 RETURN_CONST             3 (None)
+
+Disassembly of <code object bundled at 0x000001F1F4414D50, file "signal_portable_setup.py", line 19>:
+ 19           0 RESUME                   0
+
+ 20           2 LOAD_GLOBAL              1 (NULL + getattr)
+             12 LOAD_GLOBAL              2 (sys)
+             22 LOAD_CONST               1 ('_MEIPASS')
+             24 LOAD_GLOBAL              5 (NULL + Path)
+             34 LOAD_GLOBAL              6 (__file__)
+             44 CALL                     1
+             52 LOAD_ATTR                9 (NULL|self + resolve)
+             72 CALL                     0
+             80 LOAD_ATTR               10 (parent)
+            100 CALL                     3
+            108 STORE_FAST               1 (root)
+
+ 21         110 LOAD_GLOBAL              5 (NULL + Path)
+            120 LOAD_FAST                1 (root)
+            122 CALL                     1
+            130 LOAD_FAST                0 (rel)
+            132 BINARY_OP               11 (/)
+            136 RETURN_VALUE
+
+Disassembly of <code object install at 0x000001F1F421E130, file "signal_portable_setup.py", line 22>:
+ 22           0 RESUME                   0
+
+ 23           2 NOP
+
+ 24           4 LOAD_GLOBAL              1 (NULL + bundled)
+             14 LOAD_CONST               1 ('plugin_payload')
+             16 CALL                     1
+             24 STORE_FAST               1 (payload)
+
+ 25          26 LOAD_FAST                1 (payload)
+             28 LOAD_CONST               2 ('plugin.json')
+             30 BINARY_OP               11 (/)
+             34 LOAD_ATTR                3 (NULL|self + is_file)
+             54 CALL                     0
+             62 POP_JUMP_IF_TRUE        17 (to 98)
+
+ 26          64 LOAD_GLOBAL              5 (NULL + FileNotFoundError)
+             74 LOAD_CONST               3 ('插件文件缺失: ')
+             76 LOAD_FAST                1 (payload)
+             78 LOAD_CONST               2 ('plugin.json')
+             80 BINARY_OP               11 (/)
+             84 FORMAT_VALUE             0
+             86 BUILD_STRING             2
+             88 CALL                     1
+             96 RAISE_VARARGS            1
+
+ 28     >>   98 LOAD_FAST                1 (payload)
+            100 LOAD_CONST               4 ('runtime')
+            102 BINARY_OP               11 (/)
+            106 LOAD_CONST               5 ('Signal.exe')
+            108 BINARY_OP               11 (/)
+            112 LOAD_ATTR                3 (NULL|self + is_file)
+            132 CALL                     0
+            140 POP_JUMP_IF_TRUE        20 (to 182)
+
+ 29         142 LOAD_GLOBAL              5 (NULL + FileNotFoundError)
+            152 LOAD_CONST               6 ('Signal 运行时缺失: ')
+            154 LOAD_FAST                1 (payload)
+            156 LOAD_CONST               4 ('runtime')
+            158 BINARY_OP               11 (/)
+            162 LOAD_CONST               5 ('Signal.exe')
+            164 BINARY_OP               11 (/)
+            168 FORMAT_VALUE             0
+            170 BUILD_STRING             2
+            172 CALL                     1
+            180 RAISE_VARARGS            1
+
+ 31     >>  182 LOAD_GLOBAL              6 (TARGET)
+            192 LOAD_ATTR                9 (NULL|self + exists)
+            212 CALL                     0
+            220 POP_JUMP_IF_FALSE       62 (to 346)
+
+ 32         222 LOAD_GLOBAL              6 (TARGET)
+            232 LOAD_ATTR               10 (parent)
+            252 LOAD_CONST               7 ('signal-backup-')
+            254 LOAD_GLOBAL             13 (NULL + time)
+            264 LOAD_ATTR               14 (strftime)
+            284 LOAD_CONST               8 ('%Y%m%d-%H%M%S')
+            286 CALL                     1
+            294 FORMAT_VALUE             0
+            296 BUILD_STRING             2
+            298 BINARY_OP               11 (/)
+            302 STORE_FAST               2 (backup)
+
+ 33         304 LOAD_GLOBAL              6 (TARGET)
+            314 LOAD_ATTR               17 (NULL|self + rename)
+            334 LOAD_FAST                2 (backup)
+            336 CALL                     1
+            344 POP_TOP
+
+ 34     >>  346 LOAD_GLOBAL              6 (TARGET)
+            356 LOAD_ATTR               19 (NULL|self + mkdir)
+            376 LOAD_CONST               9 (True)
+            378 LOAD_CONST               9 (True)
+            380 KW_NAMES                10 (('parents', 'exist_ok'))
+            382 CALL                     2
+            390 POP_TOP
+
+ 35         392 LOAD_FAST                1 (payload)
+            394 LOAD_ATTR               21 (NULL|self + iterdir)
+            414 CALL                     0
+            422 GET_ITER
+        >>  424 FOR_ITER                84 (to 596)
+            428 STORE_FAST               3 (item)
+
+ 36         430 LOAD_GLOBAL              6 (TARGET)
+            440 LOAD_FAST                3 (item)
+            442 LOAD_ATTR               22 (name)
+            462 BINARY_OP               11 (/)
+            466 STORE_FAST               4 (dest)
+
+ 37         468 LOAD_FAST                3 (item)
+            470 LOAD_ATTR               25 (NULL|self + is_dir)
+            490 CALL                     0
+            498 POP_JUMP_IF_FALSE       25 (to 550)
+
+ 38         500 LOAD_GLOBAL             27 (NULL + shutil)
+            510 LOAD_ATTR               28 (copytree)
+            530 LOAD_FAST                3 (item)
+            532 LOAD_FAST                4 (dest)
+            534 LOAD_CONST               9 (True)
+            536 KW_NAMES                11 (('dirs_exist_ok',))
+            538 CALL                     3
+            546 POP_TOP
+            548 JUMP_BACKWARD           63 (to 424)
+
+ 40     >>  550 LOAD_GLOBAL             27 (NULL + shutil)
+            560 LOAD_ATTR               30 (copy2)
+            580 LOAD_FAST                3 (item)
+            582 LOAD_FAST                4 (dest)
+            584 CALL                     2
+            592 POP_TOP
+            594 JUMP_BACKWARD           86 (to 424)
+
+ 35     >>  596 END_FOR
+            598 NOP
+
+ 45         600 LOAD_FAST                0 (silent)
+            602 POP_JUMP_IF_TRUE        29 (to 662)
+
+ 46         604 LOAD_GLOBAL             35 (NULL + messagebox)
+            614 LOAD_ATTR               40 (showinfo)
+            634 LOAD_CONST              14 ('安装完成')
+            636 LOAD_GLOBAL             42 (APP_NAME)
+            646 FORMAT_VALUE             0
+            648 LOAD_CONST              15 (' 已安装。\n\n没有安装 Signal 桌面版，也没有写入注册表或创建快捷方式。\n请重新启动 CrossBorder Desk，然后点击 Signal 卡片使用。')
+            650 BUILD_STRING             2
+            652 CALL                     2
+            660 POP_TOP
+
+ 47     >>  662 RETURN_CONST             9 (True)
+        >>  664 PUSH_EXC_INFO
+
+ 41         666 LOAD_GLOBAL             32 (Exception)
+            676 CHECK_EXC_MATCH
+            678 POP_JUMP_IF_FALSE       43 (to 766)
+            680 STORE_FAST               5 (exc)
+
+ 42         682 LOAD_FAST                0 (silent)
+            684 POP_JUMP_IF_TRUE        31 (to 748)
+
+ 43         686 LOAD_GLOBAL             35 (NULL + messagebox)
+            696 LOAD_ATTR               36 (showerror)
+            716 LOAD_CONST              12 ('安装失败')
+            718 LOAD_GLOBAL             39 (NULL + str)
+            728 LOAD_FAST                5 (exc)
+            730 CALL                     1
+            738 CALL                     2
+            746 POP_TOP
+
+ 44     >>  748 POP_EXCEPT
+            750 LOAD_CONST               0 (None)
+            752 STORE_FAST               5 (exc)
+            754 DELETE_FAST              5 (exc)
+            756 RETURN_CONST            13 (False)
+        >>  758 LOAD_CONST               0 (None)
+            760 STORE_FAST               5 (exc)
+            762 DELETE_FAST              5 (exc)
+            764 RERAISE                  1
+
+ 41     >>  766 RERAISE                  0
+        >>  768 COPY                     3
+            770 POP_EXCEPT
+            772 RERAISE                  1
+ExceptionTable:
+  4 to 596 -> 664 [0]
+  664 to 680 -> 768 [1] lasti
+  682 to 746 -> 758 [1] lasti
+  758 to 766 -> 768 [1] lasti
+
+Disassembly of <code object uninstall at 0x000001F1F447CC70, file "signal_portable_setup.py", line 48>:
+ 48           0 RESUME                   0
+
+ 49           2 NOP
+
+ 50           4 LOAD_GLOBAL              0 (TARGET)
+             14 LOAD_ATTR                3 (NULL|self + exists)
+             34 CALL                     0
+             42 POP_JUMP_IF_FALSE       25 (to 94)
+
+ 51          44 LOAD_GLOBAL              5 (NULL + shutil)
+             54 LOAD_ATTR                6 (rmtree)
+             74 LOAD_GLOBAL              0 (TARGET)
+             84 CALL                     1
+             92 POP_TOP
+
+ 56     >>   94 LOAD_FAST                0 (silent)
+             96 POP_JUMP_IF_TRUE        22 (to 142)
+
+ 57          98 LOAD_GLOBAL             11 (NULL + messagebox)
+            108 LOAD_ATTR               16 (showinfo)
+            128 LOAD_CONST               3 ('卸载完成')
+            130 LOAD_CONST               4 ('Signal 便携插件已删除。')
+            132 CALL                     2
+            140 POP_TOP
+
+ 58     >>  142 RETURN_CONST             5 (True)
+        >>  144 PUSH_EXC_INFO
+
+ 52         146 LOAD_GLOBAL              8 (Exception)
+            156 CHECK_EXC_MATCH
+            158 POP_JUMP_IF_FALSE       43 (to 246)
+            160 STORE_FAST               1 (exc)
+
+ 53         162 LOAD_FAST                0 (silent)
+            164 POP_JUMP_IF_TRUE        31 (to 228)
+
+ 54         166 LOAD_GLOBAL             11 (NULL + messagebox)
+            176 LOAD_ATTR               12 (showerror)
+            196 LOAD_CONST               1 ('卸载失败')
+            198 LOAD_GLOBAL             15 (NULL + str)
+            208 LOAD_FAST                1 (exc)
+            210 CALL                     1
+            218 CALL                     2
+            226 POP_TOP
+
+ 55     >>  228 POP_EXCEPT
+            230 LOAD_CONST               0 (None)
+            232 STORE_FAST               1 (exc)
+            234 DELETE_FAST              1 (exc)
+            236 RETURN_CONST             2 (False)
+        >>  238 LOAD_CONST               0 (None)
+            240 STORE_FAST               1 (exc)
+            242 DELETE_FAST              1 (exc)
+            244 RERAISE                  1
+
+ 52     >>  246 RERAISE                  0
+        >>  248 COPY                     3
+            250 POP_EXCEPT
+            252 RERAISE                  1
+ExceptionTable:
+  4 to 92 -> 144 [0]
+  144 to 160 -> 248 [1] lasti
+  162 to 226 -> 238 [1] lasti
+  238 to 246 -> 248 [1] lasti
+
+Disassembly of <code object Wizard at 0x000001F1F4414EA0, file "signal_portable_setup.py", line 68>:
+ 68           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('Wizard')
+              8 STORE_NAME               2 (__qualname__)
+
+ 69          10 LOAD_CONST               1 ('毛玻璃渐变风格安装向导（图二样板）。')
+             12 STORE_NAME               3 (__doc__)
+
+ 70          14 LOAD_CONST               2 ((580, 400))
+             16 UNPACK_SEQUENCE          2
+             20 STORE_NAME               4 (W)
+             22 STORE_NAME               5 (H)
+
+ 72          24 LOAD_CONST              20 (('return', 'None'))
+             26 LOAD_CONST               3 (<code object __init__ at 0x000001F1F4615C30, file "signal_portable_setup.py", line 72>)
+             28 MAKE_FUNCTION            4 (annotations)
+             30 STORE_NAME               6 (__init__)
+
+ 94          32 LOAD_CONST              21 (('', 1))
+             34 LOAD_CONST               4 (<code object _round at 0x000001F1F45CBA00, file "signal_portable_setup.py", line 94>)
+             36 MAKE_FUNCTION            1 (defaults)
+             38 STORE_NAME               7 (_round)
+
+104          40 LOAD_CONST               5 (12)
+             42 LOAD_CONST               6 (False)
+             44 LOAD_NAME                8 (TEXT)
+             46 LOAD_CONST               7 ('w')
+             48 BUILD_TUPLE              4
+             50 LOAD_CONST               8 (<code object _text at 0x000001F1F44472D0, file "signal_portable_setup.py", line 104>)
+             52 MAKE_FUNCTION            1 (defaults)
+             54 STORE_NAME               9 (_text)
+
+109          56 LOAD_CONST              22 ((False,))
+             58 LOAD_CONST               9 (<code object _button at 0x000001F1F43FD420, file "signal_portable_setup.py", line 109>)
+             60 MAKE_FUNCTION            1 (defaults)
+             62 STORE_NAME              10 (_button)
+
+119          64 LOAD_CONST              10 (<code object _drag_start at 0x000001F1F44473F0, file "signal_portable_setup.py", line 119>)
+             66 MAKE_FUNCTION            0
+             68 STORE_NAME              11 (_drag_start)
+
+124          70 LOAD_CONST              11 (<code object _drag_move at 0x000001F1F440A830, file "signal_portable_setup.py", line 124>)
+             72 MAKE_FUNCTION            0
+             74 STORE_NAME              12 (_drag_move)
+
+129          76 LOAD_CONST              12 (<code object _drag_end at 0x000001F1F46A5B50, file "signal_portable_setup.py", line 129>)
+             78 MAKE_FUNCTION            0
+             80 STORE_NAME              13 (_drag_end)
+
+132          82 LOAD_CONST              20 (('return', 'None'))
+             84 LOAD_CONST              13 (<code object _show_step at 0x000001F1F45FA380, file "signal_portable_setup.py", line 132>)
+             86 MAKE_FUNCTION            4 (annotations)
+             88 STORE_NAME              14 (_show_step)
+
+191          90 LOAD_CONST              14 (<code object _toggle_max at 0x000001F1F46B2420, file "signal_portable_setup.py", line 191>)
+             92 MAKE_FUNCTION            0
+             94 STORE_NAME              15 (_toggle_max)
+
+197          96 LOAD_CONST              20 (('return', 'None'))
+             98 LOAD_CONST              15 (<code object _next at 0x000001F1F4412530, file "signal_portable_setup.py", line 197>)
+            100 MAKE_FUNCTION            4 (annotations)
+            102 STORE_NAME              16 (_next)
+
+201         104 LOAD_CONST              20 (('return', 'None'))
+            106 LOAD_CONST              16 (<code object _previous at 0x000001F1F4412330, file "signal_portable_setup.py", line 201>)
+            108 MAKE_FUNCTION            4 (annotations)
+            110 STORE_NAME              17 (_previous)
+
+205         112 LOAD_CONST              20 (('return', 'None'))
+            114 LOAD_CONST              17 (<code object _do_install at 0x000001F1F44BCA50, file "signal_portable_setup.py", line 205>)
+            116 MAKE_FUNCTION            4 (annotations)
+            118 STORE_NAME              18 (_do_install)
+
+217         120 LOAD_CONST              20 (('return', 'None'))
+            122 LOAD_CONST              18 (<code object run at 0x000001F1F46FD530, file "signal_portable_setup.py", line 217>)
+            124 MAKE_FUNCTION            4 (annotations)
+            126 STORE_NAME              19 (run)
+            128 RETURN_CONST            19 (None)
+
+Disassembly of <code object __init__ at 0x000001F1F4615C30, file "signal_portable_setup.py", line 72>:
+              0 MAKE_CELL                0 (self)
+
+ 72           2 RESUME                   0
+
+ 73           4 LOAD_GLOBAL              1 (NULL + tk)
+             14 LOAD_ATTR                2 (Tk)
+             34 CALL                     0
+             42 LOAD_DEREF               0 (self)
+             44 STORE_ATTR               2 (root)
+
+ 74          54 LOAD_DEREF               0 (self)
+             56 LOAD_ATTR                4 (root)
+             76 LOAD_ATTR                7 (NULL|self + overrideredirect)
+             96 LOAD_CONST               1 (True)
+             98 CALL                     1
+            106 POP_TOP
+
+ 75         108 LOAD_DEREF               0 (self)
+            110 LOAD_ATTR                4 (root)
+            130 LOAD_ATTR                9 (NULL|self + geometry)
+            150 LOAD_DEREF               0 (self)
+            152 LOAD_ATTR               10 (W)
+            172 FORMAT_VALUE             0
+            174 LOAD_CONST               2 ('x')
+            176 LOAD_DEREF               0 (self)
+            178 LOAD_ATTR               12 (H)
+            198 FORMAT_VALUE             0
+            200 LOAD_CONST               3 ('+320+180')
+            202 BUILD_STRING             4
+            204 CALL                     1
+            212 POP_TOP
+
+ 76         214 LOAD_DEREF               0 (self)
+            216 LOAD_ATTR                4 (root)
+            236 LOAD_ATTR               15 (NULL|self + resizable)
+            256 LOAD_CONST               4 (False)
+            258 LOAD_CONST               4 (False)
+            260 CALL                     2
+            268 POP_TOP
+
+ 77         270 LOAD_CONST               5 (0)
+            272 LOAD_DEREF               0 (self)
+            274 STORE_ATTR               8 (step)
+
+ 78         284 LOAD_CONST               4 (False)
+            286 LOAD_DEREF               0 (self)
+            288 STORE_ATTR               9 (installing)
+
+ 79         298 BUILD_MAP                0
+            300 LOAD_DEREF               0 (self)
+            302 STORE_ATTR              10 (images)
+
+ 80         312 LOAD_CONST               6 (('wizard_bg', 'wizard_logo', 'wizard_logo_small', 'icon_gear', 'icon_plugin', 'icon_folder'))
+            314 GET_ITER
+        >>  316 FOR_ITER                77 (to 474)
+            320 STORE_FAST               1 (name)
+
+ 82         322 LOAD_GLOBAL             23 (NULL + bundled)
+            332 LOAD_FAST                1 (name)
+            334 LOAD_CONST               7 ('.png')
+            336 BINARY_OP                0 (+)
+            340 CALL                     1
+            348 STORE_FAST               2 (path)
+
+ 83         350 LOAD_FAST                2 (path)
+            352 LOAD_ATTR               25 (NULL|self + is_file)
+            372 CALL                     0
+            380 POP_JUMP_IF_TRUE         1 (to 384)
+            382 JUMP_BACKWARD           34 (to 316)
+
+ 84     >>  384 LOAD_GLOBAL              1 (NULL + tk)
+            394 LOAD_ATTR               26 (PhotoImage)
+            414 LOAD_GLOBAL             29 (NULL + str)
+            424 LOAD_FAST                2 (path)
+            426 CALL                     1
+            434 KW_NAMES                 8 (('file',))
+            436 CALL                     1
+            444 LOAD_DEREF               0 (self)
+            446 LOAD_ATTR               20 (images)
+            466 LOAD_FAST                1 (name)
+            468 STORE_SUBSCR
+            472 JUMP_BACKWARD           79 (to 316)
+
+ 80     >>  474 END_FOR
+
+ 85         476 LOAD_GLOBAL              1 (NULL + tk)
+            486 LOAD_ATTR               30 (Canvas)
+            506 LOAD_DEREF               0 (self)
+            508 LOAD_ATTR                4 (root)
+            528 LOAD_DEREF               0 (self)
+            530 LOAD_ATTR               10 (W)
+            550 LOAD_DEREF               0 (self)
+            552 LOAD_ATTR               12 (H)
+            572 LOAD_CONST               5 (0)
+            574 KW_NAMES                 9 (('width', 'height', 'highlightthickness'))
+            576 CALL                     4
+            584 LOAD_DEREF               0 (self)
+            586 STORE_ATTR              16 (canvas)
+
+ 86         596 LOAD_DEREF               0 (self)
+            598 LOAD_ATTR               32 (canvas)
+            618 LOAD_ATTR               35 (NULL|self + pack)
+            638 LOAD_CONST              10 ('both')
+            640 LOAD_CONST               1 (True)
+            642 KW_NAMES                11 (('fill', 'expand'))
+            644 CALL                     2
+            652 POP_TOP
+
+ 87         654 LOAD_DEREF               0 (self)
+            656 LOAD_ATTR               32 (canvas)
+            676 LOAD_ATTR               37 (NULL|self + bind)
+            696 LOAD_CONST              12 ('<Button-1>')
+            698 LOAD_DEREF               0 (self)
+            700 LOAD_ATTR               38 (_drag_start)
+            720 CALL                     2
+            728 POP_TOP
+
+ 88         730 LOAD_DEREF               0 (self)
+            732 LOAD_ATTR               32 (canvas)
+            752 LOAD_ATTR               37 (NULL|self + bind)
+            772 LOAD_CONST              13 ('<B1-Motion>')
+            774 LOAD_DEREF               0 (self)
+            776 LOAD_ATTR               40 (_drag_move)
+            796 CALL                     2
+            804 POP_TOP
+
+ 89         806 LOAD_DEREF               0 (self)
+            808 LOAD_ATTR               32 (canvas)
+            828 LOAD_ATTR               37 (NULL|self + bind)
+            848 LOAD_CONST              14 ('<ButtonRelease-1>')
+            850 LOAD_DEREF               0 (self)
+            852 LOAD_ATTR               42 (_drag_end)
+            872 CALL                     2
+            880 POP_TOP
+
+ 90         882 LOAD_DEREF               0 (self)
+            884 LOAD_ATTR               32 (canvas)
+            904 LOAD_ATTR               37 (NULL|self + bind)
+            924 LOAD_CONST              15 ('<Double-Button-1>')
+            926 LOAD_CLOSURE             0 (self)
+            928 BUILD_TUPLE              1
+            930 LOAD_CONST              16 (<code object <lambda> at 0x000001F1F4412430, file "signal_portable_setup.py", line 90>)
+            932 MAKE_FUNCTION            8 (closure)
+            934 CALL                     2
+            942 POP_TOP
+
+ 91         944 LOAD_CONST               0 (None)
+            946 LOAD_DEREF               0 (self)
+            948 STORE_ATTR              22 (_drag)
+
+ 92         958 LOAD_DEREF               0 (self)
+            960 LOAD_ATTR               47 (NULL|self + _show_step)
+            980 CALL                     0
+            988 POP_TOP
+            990 RETURN_CONST             0 (None)
+
+Disassembly of <code object <lambda> at 0x000001F1F4412430, file "signal_portable_setup.py", line 90>:
+              0 COPY_FREE_VARS           1
+
+ 90           2 RESUME                   0
+              4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                0 (root)
+             26 LOAD_ATTR                3 (NULL|self + deiconify)
+             46 CALL                     0
+             54 RETURN_VALUE
+
+Disassembly of <code object _round at 0x000001F1F45CBA00, file "signal_portable_setup.py", line 94>:
+ 94           0 RESUME                   0
+
+ 95           2 BUILD_LIST               0
+              4 STORE_FAST               9 (pts)
+
+ 96           6 LOAD_FAST                3 (x2)
+              8 LOAD_FAST                5 (r)
+             10 BINARY_OP               10 (-)
+             14 LOAD_FAST                2 (y1)
+             16 LOAD_FAST                5 (r)
+             18 BINARY_OP                0 (+)
+             22 LOAD_CONST               1 (-90)
+             24 BUILD_TUPLE              3
+             26 LOAD_FAST                3 (x2)
+             28 LOAD_FAST                5 (r)
+             30 BINARY_OP               10 (-)
+             34 LOAD_FAST                4 (y2)
+             36 LOAD_FAST                5 (r)
+             38 BINARY_OP               10 (-)
+             42 LOAD_CONST               2 (0)
+             44 BUILD_TUPLE              3
+
+ 97          46 LOAD_FAST                1 (x1)
+             48 LOAD_FAST                5 (r)
+             50 BINARY_OP                0 (+)
+             54 LOAD_FAST                4 (y2)
+             56 LOAD_FAST                5 (r)
+             58 BINARY_OP               10 (-)
+             62 LOAD_CONST               3 (90)
+             64 BUILD_TUPLE              3
+             66 LOAD_FAST                1 (x1)
+             68 LOAD_FAST                5 (r)
+             70 BINARY_OP                0 (+)
+             74 LOAD_FAST                2 (y1)
+             76 LOAD_FAST                5 (r)
+             78 BINARY_OP                0 (+)
+             82 LOAD_CONST               4 (180)
+             84 BUILD_TUPLE              3
+
+ 96          86 BUILD_TUPLE              4
+             88 GET_ITER
+        >>   90 FOR_ITER               117 (to 328)
+             94 UNPACK_SEQUENCE          3
+             98 STORE_FAST              10 (cx)
+            100 STORE_FAST              11 (cy)
+            102 STORE_FAST              12 (start)
+
+ 98         104 LOAD_GLOBAL              1 (NULL + range)
+            114 LOAD_FAST               12 (start)
+            116 LOAD_FAST               12 (start)
+            118 LOAD_CONST               5 (91)
+            120 BINARY_OP                0 (+)
+            124 LOAD_CONST               6 (15)
+            126 CALL                     3
+            134 GET_ITER
+        >>  136 FOR_ITER                92 (to 324)
+            140 STORE_FAST              13 (a)
+
+ 99         142 LOAD_GLOBAL              3 (NULL + math)
+            152 LOAD_ATTR                4 (radians)
+            172 LOAD_FAST               13 (a)
+            174 CALL                     1
+            182 STORE_FAST              14 (rad)
+
+100         184 LOAD_FAST                9 (pts)
+            186 LOAD_ATTR                7 (NULL|self + extend)
+            206 LOAD_FAST               10 (cx)
+            208 LOAD_FAST                5 (r)
+            210 LOAD_GLOBAL              3 (NULL + math)
+            220 LOAD_ATTR                8 (cos)
+            240 LOAD_FAST               14 (rad)
+            242 CALL                     1
+            250 BINARY_OP                5 (*)
+            254 BINARY_OP                0 (+)
+            258 LOAD_FAST               11 (cy)
+            260 LOAD_FAST                5 (r)
+            262 LOAD_GLOBAL              3 (NULL + math)
+            272 LOAD_ATTR               10 (sin)
+            292 LOAD_FAST               14 (rad)
+            294 CALL                     1
+            302 BINARY_OP                5 (*)
+            306 BINARY_OP                0 (+)
+            310 BUILD_TUPLE              2
+            312 CALL                     1
+            320 POP_TOP
+            322 JUMP_BACKWARD           94 (to 136)
+
+ 98     >>  324 END_FOR
+            326 JUMP_BACKWARD          119 (to 90)
+
+ 96     >>  328 END_FOR
+
+101         330 LOAD_FAST                0 (self)
+            332 LOAD_ATTR               12 (canvas)
+            352 LOAD_ATTR               15 (NULL|self + create_polygon)
+            372 LOAD_FAST                9 (pts)
+            374 LOAD_CONST               7 (True)
+            376 LOAD_FAST                6 (fill)
+
+102         378 LOAD_FAST                7 (outline)
+            380 LOAD_FAST                8 (width)
+
+101         382 KW_NAMES                 8 (('smooth', 'fill', 'outline', 'width'))
+            384 CALL                     5
+            392 RETURN_VALUE
+
+Disassembly of <code object _text at 0x000001F1F44472D0, file "signal_portable_setup.py", line 104>:
+104           0 RESUME                   0
+
+105           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (canvas)
+             24 LOAD_ATTR                3 (NULL|self + create_text)
+
+106          44 LOAD_FAST                1 (x)
+             46 LOAD_FAST                2 (y)
+             48 LOAD_FAST                3 (text)
+             50 LOAD_FAST                7 (anchor)
+             52 LOAD_FAST                6 (color)
+
+107          54 LOAD_CONST               1 ('Microsoft YaHei UI')
+             56 LOAD_FAST                4 (size)
+             58 LOAD_FAST                5 (bold)
+             60 POP_JUMP_IF_FALSE        8 (to 78)
+             62 LOAD_CONST               2 ('bold')
+             64 BUILD_TUPLE              3
+
+105          66 KW_NAMES                 4 (('text', 'anchor', 'fill', 'font'))
+             68 CALL                     6
+             76 RETURN_VALUE
+
+107     >>   78 LOAD_CONST               3 ('normal')
+             80 BUILD_TUPLE              3
+
+105          82 KW_NAMES                 4 (('text', 'anchor', 'fill', 'font'))
+             84 CALL                     6
+             92 RETURN_VALUE
+
+Disassembly of <code object _button at 0x000001F1F43FD420, file "signal_portable_setup.py", line 109>:
+109           0 RESUME                   0
+
+110           2 LOAD_FAST                7 (primary)
+              4 POP_JUMP_IF_FALSE        2 (to 10)
+              6 LOAD_CONST               1 ('#4f6ee8')
+              8 JUMP_FORWARD             1 (to 12)
+        >>   10 LOAD_CONST               2 ('#f4f7ff')
+        >>   12 STORE_FAST               8 (fill)
+
+111          14 LOAD_FAST                7 (primary)
+             16 POP_JUMP_IF_FALSE        2 (to 22)
+             18 LOAD_CONST               3 ('#3b56c8')
+             20 JUMP_FORWARD             1 (to 24)
+        >>   22 LOAD_CONST               4 ('#b9c8dd')
+        >>   24 STORE_FAST               9 (outline)
+
+112          26 LOAD_FAST                7 (primary)
+             28 POP_JUMP_IF_FALSE        2 (to 34)
+             30 LOAD_CONST               5 ('#ffffff')
+             32 JUMP_FORWARD             1 (to 36)
+        >>   34 LOAD_CONST               6 ('#475569')
+        >>   36 STORE_FAST              10 (fg)
+
+113          38 LOAD_FAST                0 (self)
+             40 LOAD_ATTR                1 (NULL|self + _round)
+             60 LOAD_FAST                1 (x)
+             62 LOAD_FAST                2 (y)
+             64 LOAD_FAST                1 (x)
+             66 LOAD_FAST                3 (w)
+             68 BINARY_OP                0 (+)
+             72 LOAD_FAST                2 (y)
+             74 LOAD_FAST                4 (h)
+             76 BINARY_OP                0 (+)
+             80 LOAD_CONST               7 (9)
+             82 LOAD_FAST                8 (fill)
+             84 LOAD_FAST                9 (outline)
+             86 LOAD_CONST               8 (1)
+             88 CALL                     8
+             96 STORE_FAST              11 (rect)
+
+114          98 LOAD_FAST                0 (self)
+            100 LOAD_ATTR                3 (NULL|self + _text)
+            120 LOAD_FAST                1 (x)
+            122 LOAD_FAST                3 (w)
+            124 LOAD_CONST               9 (2)
+            126 BINARY_OP               11 (/)
+            130 BINARY_OP                0 (+)
+            134 LOAD_FAST                2 (y)
+            136 LOAD_FAST                4 (h)
+            138 LOAD_CONST               9 (2)
+            140 BINARY_OP               11 (/)
+            144 BINARY_OP                0 (+)
+            148 LOAD_CONST               8 (1)
+            150 BINARY_OP                0 (+)
+            154 LOAD_FAST                5 (text)
+            156 LOAD_CONST              10 (11)
+            158 LOAD_FAST                7 (primary)
+            160 LOAD_FAST               10 (fg)
+            162 LOAD_CONST              11 ('center')
+            164 CALL                     7
+            172 STORE_FAST              12 (label)
+
+115         174 LOAD_FAST               11 (rect)
+            176 LOAD_FAST               12 (label)
+            178 BUILD_TUPLE              2
+            180 GET_ITER
+        >>  182 FOR_ITER                34 (to 254)
+            186 STORE_FAST              13 (item)
+
+116         188 LOAD_FAST                0 (self)
+            190 LOAD_ATTR                4 (canvas)
+            210 LOAD_ATTR                7 (NULL|self + tag_bind)
+            230 LOAD_FAST               13 (item)
+            232 LOAD_CONST              12 ('<Button-1>')
+            234 LOAD_FAST                6 (command)
+            236 BUILD_TUPLE              1
+            238 LOAD_CONST              13 (<code object <lambda> at 0x000001F1F46A5ED0, file "signal_portable_setup.py", line 116>)
+            240 MAKE_FUNCTION            1 (defaults)
+            242 CALL                     3
+            250 POP_TOP
+            252 JUMP_BACKWARD           36 (to 182)
+
+115     >>  254 END_FOR
+
+117         256 LOAD_FAST               11 (rect)
+            258 LOAD_FAST               12 (label)
+            260 BUILD_TUPLE              2
+            262 RETURN_VALUE
+
+Disassembly of <code object <lambda> at 0x000001F1F46A5ED0, file "signal_portable_setup.py", line 116>:
+116           0 RESUME                   0
+              2 LOAD_FAST                1 (c)
+              4 POP_JUMP_IF_FALSE        7 (to 20)
+              6 PUSH_NULL
+              8 LOAD_FAST                1 (c)
+             10 CALL                     0
+             18 RETURN_VALUE
+        >>   20 LOAD_CONST               0 (None)
+             22 RETURN_VALUE
+
+Disassembly of <code object _drag_start at 0x000001F1F44473F0, file "signal_portable_setup.py", line 119>:
+119           0 RESUME                   0
+
+120           2 LOAD_GLOBAL              1 (NULL + getattr)
+             12 LOAD_FAST                0 (self)
+             14 LOAD_CONST               1 ('_no_drag')
+             16 LOAD_CONST               2 (False)
+             18 CALL                     3
+             26 POP_JUMP_IF_FALSE        1 (to 30)
+
+121          28 RETURN_CONST             0 (None)
+
+122     >>   30 LOAD_FAST                1 (event)
+             32 LOAD_ATTR                2 (x)
+             52 LOAD_FAST                1 (event)
+             54 LOAD_ATTR                4 (y)
+             74 BUILD_TUPLE              2
+             76 LOAD_FAST                0 (self)
+             78 STORE_ATTR               3 (_drag)
+             88 RETURN_CONST             0 (None)
+
+Disassembly of <code object _drag_move at 0x000001F1F440A830, file "signal_portable_setup.py", line 124>:
+124           0 RESUME                   0
+
+125           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (_drag)
+             24 POP_JUMP_IF_FALSE      140 (to 306)
+
+126          26 LOAD_FAST                0 (self)
+             28 LOAD_ATTR                2 (root)
+             48 LOAD_ATTR                5 (NULL|self + geometry)
+             68 LOAD_CONST               1 ('+')
+             70 LOAD_FAST                0 (self)
+             72 LOAD_ATTR                2 (root)
+             92 LOAD_ATTR                7 (NULL|self + winfo_x)
+            112 CALL                     0
+            120 LOAD_FAST                1 (event)
+            122 LOAD_ATTR                8 (x)
+            142 BINARY_OP                0 (+)
+            146 LOAD_FAST                0 (self)
+            148 LOAD_ATTR                0 (_drag)
+            168 LOAD_CONST               2 (0)
+            170 BINARY_SUBSCR
+            174 BINARY_OP               10 (-)
+            178 FORMAT_VALUE             0
+            180 LOAD_CONST               1 ('+')
+
+127         182 LOAD_FAST                0 (self)
+            184 LOAD_ATTR                2 (root)
+            204 LOAD_ATTR               11 (NULL|self + winfo_y)
+            224 CALL                     0
+            232 LOAD_FAST                1 (event)
+            234 LOAD_ATTR               12 (y)
+            254 BINARY_OP                0 (+)
+            258 LOAD_FAST                0 (self)
+            260 LOAD_ATTR                0 (_drag)
+            280 LOAD_CONST               3 (1)
+            282 BINARY_SUBSCR
+            286 BINARY_OP               10 (-)
+            290 FORMAT_VALUE             0
+
+126         292 BUILD_STRING             4
+            294 CALL                     1
+            302 POP_TOP
+            304 RETURN_CONST             0 (None)
+
+125     >>  306 RETURN_CONST             0 (None)
+
+Disassembly of <code object _drag_end at 0x000001F1F46A5B50, file "signal_portable_setup.py", line 129>:
+129           0 RESUME                   0
+
+130           2 LOAD_CONST               0 (None)
+              4 LOAD_FAST                0 (self)
+              6 STORE_ATTR               0 (_drag)
+             16 RETURN_CONST             0 (None)
+
+Disassembly of <code object _show_step at 0x000001F1F45FA380, file "signal_portable_setup.py", line 132>:
+              0 MAKE_CELL                0 (self)
+
+132           2 RESUME                   0
+
+133           4 LOAD_DEREF               0 (self)
+              6 LOAD_ATTR                0 (canvas)
+             26 LOAD_ATTR                3 (NULL|self + delete)
+             46 LOAD_CONST               1 ('all')
+             48 CALL                     1
+             56 POP_TOP
+
+134          58 LOAD_CONST               2 (False)
+             60 LOAD_DEREF               0 (self)
+             62 STORE_ATTR               2 (_no_drag)
+
+135          72 LOAD_CONST               3 ('wizard_bg')
+             74 LOAD_DEREF               0 (self)
+             76 LOAD_ATTR                6 (images)
+             96 CONTAINS_OP              0
+             98 POP_JUMP_IF_FALSE       45 (to 190)
+
+136         100 LOAD_DEREF               0 (self)
+            102 LOAD_ATTR                0 (canvas)
+            122 LOAD_ATTR                9 (NULL|self + create_image)
+            142 LOAD_CONST               4 (0)
+            144 LOAD_CONST               4 (0)
+            146 LOAD_DEREF               0 (self)
+            148 LOAD_ATTR                6 (images)
+            168 LOAD_CONST               3 ('wizard_bg')
+            170 BINARY_SUBSCR
+            174 LOAD_CONST               5 ('nw')
+            176 KW_NAMES                 6 (('image', 'anchor'))
+            178 CALL                     4
+            186 POP_TOP
+            188 JUMP_FORWARD            28 (to 246)
+
+138     >>  190 LOAD_DEREF               0 (self)
+            192 LOAD_ATTR                0 (canvas)
+            212 LOAD_ATTR               11 (NULL|self + configure)
+            232 LOAD_CONST               7 ('#e8f0ff')
+            234 KW_NAMES                 8 (('bg',))
+            236 CALL                     1
+            244 POP_TOP
+
+140     >>  246 LOAD_CONST               9 ('wizard_logo_small')
+            248 LOAD_DEREF               0 (self)
+            250 LOAD_ATTR                6 (images)
+            270 CONTAINS_OP              0
+            272 POP_JUMP_IF_FALSE       44 (to 362)
+
+141         274 LOAD_DEREF               0 (self)
+            276 LOAD_ATTR                0 (canvas)
+            296 LOAD_ATTR                9 (NULL|self + create_image)
+            316 LOAD_CONST              10 (20)
+            318 LOAD_CONST              10 (20)
+            320 LOAD_DEREF               0 (self)
+            322 LOAD_ATTR                6 (images)
+            342 LOAD_CONST               9 ('wizard_logo_small')
+            344 BINARY_SUBSCR
+            348 LOAD_CONST              11 ('center')
+            350 KW_NAMES                 6 (('image', 'anchor'))
+            352 CALL                     4
+            360 POP_TOP
+
+142     >>  362 LOAD_DEREF               0 (self)
+            364 LOAD_ATTR               13 (NULL|self + _text)
+            384 LOAD_CONST              12 (42)
+            386 LOAD_CONST              10 (20)
+            388 LOAD_CONST              13 ('CrossBorder Desk · Signal 便携插件 ')
+            390 LOAD_GLOBAL             14 (VERSION)
+            400 FORMAT_VALUE             0
+            402 LOAD_CONST              14 (' 安装向导')
+            404 BUILD_STRING             3
+            406 LOAD_CONST              15 (10)
+            408 LOAD_CONST               2 (False)
+            410 LOAD_CONST              16 ('#1e3a5f')
+            412 CALL                     6
+            420 POP_TOP
+
+143         422 LOAD_CONST              17 (470)
+            424 LOAD_CONST              18 ('─')
+            426 LOAD_DEREF               0 (self)
+            428 LOAD_ATTR               16 (root)
+            448 LOAD_ATTR               18 (withdraw)
+            468 BUILD_TUPLE              3
+
+144         470 LOAD_CONST              19 (510)
+            472 LOAD_CONST              20 ('□')
+            474 LOAD_DEREF               0 (self)
+            476 LOAD_ATTR               20 (_toggle_max)
+            496 BUILD_TUPLE              3
+
+145         498 LOAD_CONST              21 (550)
+            500 LOAD_CONST              22 ('×')
+            502 LOAD_DEREF               0 (self)
+            504 LOAD_ATTR               16 (root)
+            524 LOAD_ATTR               22 (destroy)
+            544 BUILD_TUPLE              3
+
+143         546 BUILD_TUPLE              3
+            548 GET_ITER
+        >>  550 FOR_ITER               105 (to 764)
+            554 UNPACK_SEQUENCE          3
+            558 STORE_FAST               1 (x)
+            560 STORE_FAST               2 (symbol)
+            562 STORE_FAST               3 (cmd)
+
+146         564 LOAD_DEREF               0 (self)
+            566 LOAD_ATTR               25 (NULL|self + _round)
+            586 LOAD_FAST                1 (x)
+            588 LOAD_CONST              23 (6)
+            590 BINARY_OP               10 (-)
+            594 LOAD_CONST              23 (6)
+            596 LOAD_FAST                1 (x)
+            598 LOAD_CONST              24 (34)
+            600 BINARY_OP                0 (+)
+            604 LOAD_CONST              24 (34)
+            606 LOAD_CONST              25 (8)
+            608 LOAD_CONST              26 ('#1e293b')
+            610 LOAD_CONST              27 ('#334155')
+            612 LOAD_CONST              28 (1)
+            614 CALL                     8
+            622 STORE_FAST               4 (rect)
+
+147         624 LOAD_DEREF               0 (self)
+            626 LOAD_ATTR               13 (NULL|self + _text)
+            646 LOAD_FAST                1 (x)
+            648 LOAD_CONST              29 (14)
+            650 BINARY_OP                0 (+)
+            654 LOAD_CONST              10 (20)
+            656 LOAD_FAST                2 (symbol)
+            658 LOAD_CONST              30 (12)
+            660 LOAD_CONST               2 (False)
+            662 LOAD_CONST              31 ('#ffffff')
+            664 LOAD_CONST              11 ('center')
+            666 CALL                     7
+            674 STORE_FAST               5 (glyph)
+
+148         676 LOAD_FAST                4 (rect)
+            678 LOAD_FAST                5 (glyph)
+            680 BUILD_TUPLE              2
+            682 GET_ITER
+        >>  684 FOR_ITER                36 (to 760)
+            688 STORE_FAST               6 (item)
+
+149         690 LOAD_DEREF               0 (self)
+            692 LOAD_ATTR                0 (canvas)
+            712 LOAD_ATTR               27 (NULL|self + tag_bind)
+            732 LOAD_FAST                6 (item)
+            734 LOAD_CONST              32 ('<Button-1>')
+
+150         736 LOAD_FAST                3 (cmd)
+            738 BUILD_TUPLE              1
+            740 LOAD_CLOSURE             0 (self)
+            742 BUILD_TUPLE              1
+            744 LOAD_CONST              33 (<code object <lambda> at 0x000001F1F4425C50, file "signal_portable_setup.py", line 150>)
+            746 MAKE_FUNCTION            9 (defaults, closure)
+
+149         748 CALL                     3
+            756 POP_TOP
+            758 JUMP_BACKWARD           38 (to 684)
+
+148     >>  760 END_FOR
+            762 JUMP_BACKWARD          107 (to 550)
+
+143     >>  764 END_FOR
+
+152         766 LOAD_DEREF               0 (self)
+            768 LOAD_ATTR               13 (NULL|self + _text)
+            788 LOAD_CONST              34 (36)
+            790 LOAD_CONST              35 (88)
+            792 LOAD_CONST              36 ('Signal 便携插件安装向导')
+            794 LOAD_CONST              37 (21)
+            796 LOAD_CONST              38 (True)
+            798 LOAD_CONST              39 ('#0f172a')
+            800 CALL                     6
+            808 POP_TOP
+
+153         810 LOAD_DEREF               0 (self)
+            812 LOAD_ATTR               13 (NULL|self + _text)
+            832 LOAD_CONST              34 (36)
+            834 LOAD_CONST              40 (118)
+            836 LOAD_CONST              41 ('CrossBorder Desk Signal 插件 · 版本 ')
+            838 LOAD_GLOBAL             14 (VERSION)
+            848 FORMAT_VALUE             0
+            850 BUILD_STRING             2
+            852 LOAD_CONST              42 (11)
+            854 LOAD_CONST               2 (False)
+            856 LOAD_CONST              43 ('#475569')
+            858 CALL                     6
+            866 POP_TOP
+
+154         868 LOAD_CONST              44 ('wizard_logo')
+            870 LOAD_DEREF               0 (self)
+            872 LOAD_ATTR                6 (images)
+            892 CONTAINS_OP              0
+            894 POP_JUMP_IF_FALSE       44 (to 984)
+
+155         896 LOAD_DEREF               0 (self)
+            898 LOAD_ATTR                0 (canvas)
+            918 LOAD_ATTR                9 (NULL|self + create_image)
+            938 LOAD_CONST              45 (505)
+            940 LOAD_CONST              46 (100)
+            942 LOAD_DEREF               0 (self)
+            944 LOAD_ATTR                6 (images)
+            964 LOAD_CONST              44 ('wizard_logo')
+            966 BINARY_SUBSCR
+            970 LOAD_CONST              11 ('center')
+            972 KW_NAMES                 6 (('image', 'anchor'))
+            974 CALL                     4
+            982 POP_TOP
+
+157     >>  984 LOAD_DEREF               0 (self)
+            986 LOAD_ATTR               28 (step)
+           1006 LOAD_CONST               4 (0)
+           1008 COMPARE_OP              40 (==)
+           1012 POP_JUMP_IF_FALSE      177 (to 1368)
+
+158        1014 BUILD_LIST               0
+           1016 LOAD_CONST              47 ((('icon_gear', 168, '本插件内置官方 Signal 8.36.0 完整运行时。'), ('icon_plugin', 224, '安装后无需在电脑上安 Signal 桌面版，直接在 CrossBorder\nDesk 中点击即可使用。'), ('icon_folder', 292, '本安装程序只复制文件：不写注册表、不创建快捷方式、不\n安装桌面程序。')))
+           1018 LIST_EXTEND              1
+           1020 STORE_FAST               7 (rows)
+
+163        1022 LOAD_FAST                7 (rows)
+           1024 GET_ITER
+        >> 1026 FOR_ITER                92 (to 1214)
+           1030 UNPACK_SEQUENCE          3
+           1034 STORE_FAST               8 (name)
+           1036 STORE_FAST               9 (y)
+           1038 STORE_FAST              10 (text)
+
+164        1040 LOAD_FAST                8 (name)
+           1042 LOAD_DEREF               0 (self)
+           1044 LOAD_ATTR                6 (images)
+           1064 CONTAINS_OP              0
+           1066 POP_JUMP_IF_FALSE       47 (to 1162)
+
+165        1068 LOAD_DEREF               0 (self)
+           1070 LOAD_ATTR                0 (canvas)
+           1090 LOAD_ATTR                9 (NULL|self + create_image)
+           1110 LOAD_CONST              48 (56)
+           1112 LOAD_FAST                9 (y)
+           1114 LOAD_CONST              23 (6)
+           1116 BINARY_OP               10 (-)
+           1120 LOAD_DEREF               0 (self)
+           1122 LOAD_ATTR                6 (images)
+           1142 LOAD_FAST                8 (name)
+           1144 BINARY_SUBSCR
+           1148 LOAD_CONST              11 ('center')
+           1150 KW_NAMES                 6 (('image', 'anchor'))
+           1152 CALL                     4
+           1160 POP_TOP
+
+166     >> 1162 LOAD_DEREF               0 (self)
+           1164 LOAD_ATTR               13 (NULL|self + _text)
+           1184 LOAD_CONST              49 (80)
+           1186 LOAD_FAST                9 (y)
+           1188 LOAD_CONST              25 (8)
+           1190 BINARY_OP               10 (-)
+           1194 LOAD_FAST               10 (text)
+           1196 LOAD_CONST              30 (12)
+           1198 LOAD_CONST               2 (False)
+           1200 LOAD_CONST              50 ('#1f2937')
+           1202 CALL                     6
+           1210 POP_TOP
+           1212 JUMP_BACKWARD           94 (to 1026)
+
+163     >> 1214 END_FOR
+
+167        1216 LOAD_DEREF               0 (self)
+           1218 LOAD_ATTR               31 (NULL|self + _button)
+           1238 LOAD_CONST              51 (330)
+           1240 LOAD_CONST              52 (350)
+           1242 LOAD_CONST              46 (100)
+           1244 LOAD_CONST              53 (32)
+           1246 LOAD_CONST              54 ('取消')
+           1248 LOAD_DEREF               0 (self)
+           1250 LOAD_ATTR               16 (root)
+           1270 LOAD_ATTR               22 (destroy)
+           1290 CALL                     6
+           1298 POP_TOP
+
+168        1300 LOAD_DEREF               0 (self)
+           1302 LOAD_ATTR               31 (NULL|self + _button)
+           1322 LOAD_CONST              55 (450)
+           1324 LOAD_CONST              52 (350)
+           1326 LOAD_CONST              56 (110)
+           1328 LOAD_CONST              53 (32)
+           1330 LOAD_CONST              57 ('下一步 →')
+           1332 LOAD_DEREF               0 (self)
+           1334 LOAD_ATTR               32 (_next)
+           1354 LOAD_CONST              38 (True)
+           1356 CALL                     7
+           1364 POP_TOP
+           1366 RETURN_CONST             0 (None)
+
+169     >> 1368 LOAD_DEREF               0 (self)
+           1370 LOAD_ATTR               28 (step)
+           1390 LOAD_CONST              28 (1)
+           1392 COMPARE_OP              40 (==)
+           1396 EXTENDED_ARG             1
+           1398 POP_JUMP_IF_FALSE      270 (to 1940)
+
+170        1400 LOAD_DEREF               0 (self)
+           1402 LOAD_ATTR               13 (NULL|self + _text)
+           1422 LOAD_CONST              34 (36)
+           1424 LOAD_CONST              58 (165)
+           1426 LOAD_CONST              59 ('确认安装')
+           1428 LOAD_CONST              60 (17)
+           1430 LOAD_CONST              38 (True)
+           1432 CALL                     5
+           1440 POP_TOP
+
+171        1442 LOAD_DEREF               0 (self)
+           1444 LOAD_ATTR               13 (NULL|self + _text)
+           1464 LOAD_CONST              34 (36)
+           1466 LOAD_CONST              61 (200)
+           1468 LOAD_CONST              62 ('安装位置：')
+           1470 LOAD_CONST              42 (11)
+           1472 LOAD_CONST               2 (False)
+           1474 LOAD_GLOBAL             34 (MUTED)
+           1484 CALL                     6
+           1492 POP_TOP
+
+172        1494 LOAD_DEREF               0 (self)
+           1496 LOAD_ATTR               25 (NULL|self + _round)
+           1516 LOAD_CONST              24 (34)
+           1518 LOAD_CONST              63 (215)
+           1520 LOAD_CONST              64 (545)
+           1522 LOAD_CONST              65 (250)
+           1524 LOAD_CONST              25 (8)
+           1526 LOAD_CONST              31 ('#ffffff')
+           1528 LOAD_CONST              66 ('#b9c8dd')
+           1530 LOAD_CONST              28 (1)
+           1532 CALL                     8
+           1540 POP_TOP
+
+173        1542 LOAD_DEREF               0 (self)
+           1544 LOAD_ATTR               13 (NULL|self + _text)
+           1564 LOAD_CONST              67 (46)
+           1566 LOAD_CONST              68 (233)
+           1568 LOAD_GLOBAL             37 (NULL + str)
+           1578 LOAD_GLOBAL             38 (TARGET)
+           1588 CALL                     1
+           1596 LOAD_CONST              15 (10)
+           1598 LOAD_CONST               2 (False)
+           1600 LOAD_CONST              50 ('#1f2937')
+           1602 CALL                     6
+           1610 POP_TOP
+
+174        1612 LOAD_DEREF               0 (self)
+           1614 LOAD_ATTR               13 (NULL|self + _text)
+           1634 LOAD_CONST              34 (36)
+           1636 LOAD_CONST              69 (278)
+
+175        1638 LOAD_CONST              70 ('现有插件会自动备份为 signal-backup-时间戳 文件夹。\n安装约需复制 465 MB 文件，请稍候。\n安装完成后请重启 CrossBorder Desk。')
+
+177        1640 LOAD_CONST              42 (11)
+           1642 LOAD_CONST               2 (False)
+           1644 LOAD_CONST              50 ('#1f2937')
+
+174        1646 CALL                     6
+           1654 POP_TOP
+
+178        1656 LOAD_DEREF               0 (self)
+           1658 LOAD_ATTR               31 (NULL|self + _button)
+           1678 LOAD_CONST              24 (34)
+           1680 LOAD_CONST              52 (350)
+           1682 LOAD_CONST              71 (90)
+           1684 LOAD_CONST              53 (32)
+           1686 LOAD_CONST              72 ('上一步')
+           1688 LOAD_DEREF               0 (self)
+           1690 LOAD_ATTR               40 (_previous)
+           1710 CALL                     6
+           1718 POP_TOP
+
+179        1720 LOAD_DEREF               0 (self)
+           1722 LOAD_ATTR               31 (NULL|self + _button)
+           1742 LOAD_CONST              51 (330)
+           1744 LOAD_CONST              52 (350)
+           1746 LOAD_CONST              46 (100)
+           1748 LOAD_CONST              53 (32)
+           1750 LOAD_CONST              73 ('退出')
+           1752 LOAD_DEREF               0 (self)
+           1754 LOAD_ATTR               16 (root)
+           1774 LOAD_ATTR               22 (destroy)
+           1794 CALL                     6
+           1802 POP_TOP
+
+180        1804 LOAD_DEREF               0 (self)
+           1806 LOAD_ATTR               31 (NULL|self + _button)
+           1826 LOAD_CONST              55 (450)
+           1828 LOAD_CONST              52 (350)
+           1830 LOAD_CONST              56 (110)
+           1832 LOAD_CONST              53 (32)
+
+181        1834 LOAD_DEREF               0 (self)
+           1836 LOAD_ATTR               42 (installing)
+           1856 POP_JUMP_IF_FALSE        2 (to 1862)
+           1858 LOAD_CONST              74 ('正在安装…')
+           1860 JUMP_FORWARD             1 (to 1864)
+        >> 1862 LOAD_CONST              75 ('安装')
+
+182     >> 1864 LOAD_DEREF               0 (self)
+           1866 LOAD_ATTR               42 (installing)
+           1886 POP_JUMP_IF_FALSE        8 (to 1904)
+           1888 LOAD_CONST               0 (None)
+           1890 LOAD_CONST              38 (True)
+
+180        1892 CALL                     7
+           1900 POP_TOP
+           1902 RETURN_CONST             0 (None)
+
+182     >> 1904 LOAD_DEREF               0 (self)
+           1906 LOAD_ATTR               44 (_do_install)
+           1926 LOAD_CONST              38 (True)
+
+180        1928 CALL                     7
+           1936 POP_TOP
+           1938 RETURN_CONST             0 (None)
+
+184     >> 1940 LOAD_DEREF               0 (self)
+           1942 LOAD_ATTR               13 (NULL|self + _text)
+           1962 LOAD_CONST              34 (36)
+           1964 LOAD_CONST              76 (172)
+           1966 LOAD_CONST              77 ('安装完成')
+           1968 LOAD_CONST              78 (18)
+           1970 LOAD_CONST              38 (True)
+           1972 LOAD_GLOBAL             46 (SUCCESS)
+           1982 CALL                     6
+           1990 POP_TOP
+
+185        1992 LOAD_DEREF               0 (self)
+           1994 LOAD_ATTR               13 (NULL|self + _text)
+           2014 LOAD_CONST              34 (36)
+           2016 LOAD_CONST              79 (220)
+
+186        2018 LOAD_CONST              80 ('Signal 便携插件已安装完成。\n\n请重新启动 CrossBorder Desk，然后点击 Signal 卡片，\n用手机扫码登录即可使用。')
+
+188        2020 LOAD_CONST              30 (12)
+           2022 LOAD_CONST               2 (False)
+           2024 LOAD_CONST              50 ('#1f2937')
+
+185        2026 CALL                     6
+           2034 POP_TOP
+
+189        2036 LOAD_DEREF               0 (self)
+           2038 LOAD_ATTR               31 (NULL|self + _button)
+           2058 LOAD_CONST              55 (450)
+           2060 LOAD_CONST              52 (350)
+           2062 LOAD_CONST              56 (110)
+           2064 LOAD_CONST              53 (32)
+           2066 LOAD_CONST              81 ('完成')
+           2068 LOAD_DEREF               0 (self)
+           2070 LOAD_ATTR               16 (root)
+           2090 LOAD_ATTR               22 (destroy)
+           2110 LOAD_CONST              38 (True)
+           2112 CALL                     7
+           2120 POP_TOP
+           2122 RETURN_CONST             0 (None)
+
+Disassembly of <code object <lambda> at 0x000001F1F4425C50, file "signal_portable_setup.py", line 150>:
+              0 COPY_FREE_VARS           1
+
+150           2 RESUME                   0
+              4 LOAD_GLOBAL              1 (NULL + setattr)
+             14 LOAD_DEREF               2 (self)
+             16 LOAD_CONST               1 ('_no_drag')
+             18 LOAD_CONST               2 (True)
+             20 CALL                     3
+             28 PUSH_NULL
+             30 LOAD_FAST                1 (c)
+             32 CALL                     0
+             40 BUILD_TUPLE              2
+             42 RETURN_VALUE
+
+Disassembly of <code object _toggle_max at 0x000001F1F46B2420, file "signal_portable_setup.py", line 191>:
+191           0 RESUME                   0
+
+192           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (root)
+             24 LOAD_ATTR                3 (NULL|self + geometry)
+             44 CALL                     0
+             52 LOAD_ATTR                5 (NULL|self + startswith)
+             72 LOAD_CONST               1 ('580x400')
+             74 CALL                     1
+             82 POP_JUMP_IF_FALSE       28 (to 140)
+
+193          84 LOAD_FAST                0 (self)
+             86 LOAD_ATTR                0 (root)
+            106 LOAD_ATTR                3 (NULL|self + geometry)
+            126 LOAD_CONST               2 ('900x620+200+100')
+            128 CALL                     1
+            136 POP_TOP
+            138 RETURN_CONST             0 (None)
+
+195     >>  140 LOAD_FAST                0 (self)
+            142 LOAD_ATTR                0 (root)
+            162 LOAD_ATTR                3 (NULL|self + geometry)
+            182 LOAD_CONST               3 ('580x400+320+180')
+            184 CALL                     1
+            192 POP_TOP
+            194 RETURN_CONST             0 (None)
+
+Disassembly of <code object _next at 0x000001F1F4412530, file "signal_portable_setup.py", line 197>:
+197           0 RESUME                   0
+
+198           2 LOAD_CONST               1 (1)
+              4 LOAD_FAST                0 (self)
+              6 STORE_ATTR               0 (step)
+
+199          16 LOAD_FAST                0 (self)
+             18 LOAD_ATTR                3 (NULL|self + _show_step)
+             38 CALL                     0
+             46 POP_TOP
+             48 RETURN_CONST             0 (None)
+
+Disassembly of <code object _previous at 0x000001F1F4412330, file "signal_portable_setup.py", line 201>:
+201           0 RESUME                   0
+
+202           2 LOAD_CONST               1 (0)
+              4 LOAD_FAST                0 (self)
+              6 STORE_ATTR               0 (step)
+
+203          16 LOAD_FAST                0 (self)
+             18 LOAD_ATTR                3 (NULL|self + _show_step)
+             38 CALL                     0
+             46 POP_TOP
+             48 RETURN_CONST             0 (None)
+
+Disassembly of <code object _do_install at 0x000001F1F44BCA50, file "signal_portable_setup.py", line 205>:
+205           0 RESUME                   0
+
+206           2 LOAD_CONST               1 (True)
+              4 LOAD_FAST                0 (self)
+              6 STORE_ATTR               0 (installing)
+
+207          16 LOAD_FAST                0 (self)
+             18 LOAD_ATTR                3 (NULL|self + _show_step)
+             38 CALL                     0
+             46 POP_TOP
+
+208          48 LOAD_FAST                0 (self)
+             50 LOAD_ATTR                4 (root)
+             70 LOAD_ATTR                7 (NULL|self + update_idletasks)
+             90 CALL                     0
+             98 POP_TOP
+
+209         100 LOAD_GLOBAL              9 (NULL + install)
+            110 LOAD_CONST               1 (True)
+            112 KW_NAMES                 2 (('silent',))
+            114 CALL                     1
+            122 POP_JUMP_IF_TRUE        24 (to 172)
+
+210         124 LOAD_CONST               3 (False)
+            126 LOAD_FAST                0 (self)
+            128 STORE_ATTR               0 (installing)
+
+211         138 LOAD_FAST                0 (self)
+            140 LOAD_ATTR                3 (NULL|self + _show_step)
+            160 CALL                     0
+            168 POP_TOP
+
+212         170 RETURN_CONST             0 (None)
+
+213     >>  172 LOAD_CONST               4 (2)
+            174 LOAD_FAST                0 (self)
+            176 STORE_ATTR               5 (step)
+
+214         186 LOAD_CONST               3 (False)
+            188 LOAD_FAST                0 (self)
+            190 STORE_ATTR               0 (installing)
+
+215         200 LOAD_FAST                0 (self)
+            202 LOAD_ATTR                3 (NULL|self + _show_step)
+            222 CALL                     0
+            230 POP_TOP
+            232 RETURN_CONST             0 (None)
+
+Disassembly of <code object run at 0x000001F1F46FD530, file "signal_portable_setup.py", line 217>:
+217           0 RESUME                   0
+
+218           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (root)
+             24 LOAD_ATTR                3 (NULL|self + mainloop)
+             44 CALL                     0
+             52 POP_TOP
+             54 RETURN_CONST             0 (None)
+
+Disassembly of <code object main at 0x000001F1F43FD990, file "signal_portable_setup.py", line 220>:
+220           0 RESUME                   0
+
+221           2 LOAD_CONST               1 ('--silent-install')
+              4 LOAD_GLOBAL              0 (sys)
+             14 LOAD_ATTR                2 (argv)
+             34 CONTAINS_OP              0
+             36 POP_JUMP_IF_FALSE       35 (to 108)
+
+222          38 LOAD_GLOBAL              1 (NULL + sys)
+             48 LOAD_ATTR                4 (exit)
+             68 LOAD_GLOBAL              7 (NULL + install)
+             78 LOAD_CONST               2 (True)
+             80 KW_NAMES                 3 (('silent',))
+             82 CALL                     1
+             90 POP_JUMP_IF_FALSE        2 (to 96)
+             92 LOAD_CONST               4 (0)
+             94 JUMP_FORWARD             1 (to 98)
+        >>   96 LOAD_CONST               5 (1)
+        >>   98 CALL                     1
+            106 POP_TOP
+
+223     >>  108 LOAD_CONST               6 ('--silent-uninstall')
+            110 LOAD_GLOBAL              0 (sys)
+            120 LOAD_ATTR                2 (argv)
+            140 CONTAINS_OP              0
+            142 POP_JUMP_IF_FALSE       35 (to 214)
+
+224         144 LOAD_GLOBAL              1 (NULL + sys)
+            154 LOAD_ATTR                4 (exit)
+            174 LOAD_GLOBAL              9 (NULL + uninstall)
+            184 LOAD_CONST               2 (True)
+            186 KW_NAMES                 3 (('silent',))
+            188 CALL                     1
+            196 POP_JUMP_IF_FALSE        2 (to 202)
+            198 LOAD_CONST               4 (0)
+            200 JUMP_FORWARD             1 (to 204)
+        >>  202 LOAD_CONST               5 (1)
+        >>  204 CALL                     1
+            212 POP_TOP
+
+225     >>  214 LOAD_GLOBAL             11 (NULL + Wizard)
+            224 CALL                     0
+            232 LOAD_ATTR               13 (NULL|self + run)
+            252 CALL                     0
+            260 POP_TOP
+            262 RETURN_CONST             0 (None)
+
+
+=== CO_CONSTS ===
+'Installer for the portable (no-Signal-install) add-on of CrossBorder Desk.\n\nThis installer only copies files. It never writes to the registry, never\ncreates shortcuts, and never installs Signal Desktop. The Signal runtime is\nalready bundled inside the payload folder.\n'
+0
+('annotations',)
+None
+('Path',)
+('messagebox',)
+'CrossBorder Desk · Signal 便携插件'
+'1.1.0'
+'LOCALAPPDATA'
+'AppData'
+'Local'
+'Programs'
+'CrossBorderDesk'
+'plugins'
+'signal'
+<code object bundled at 0x000001F1F4414D50, file "signal_portable_setup.py", line 19>
+<code object install at 0x000001F1F421E130, file "signal_portable_setup.py", line 22>
+<code object uninstall at 0x000001F1F447CC70, file "signal_portable_setup.py", line 48>
+'#0f2f57'
+'#2563eb'
+'#1f9d55'
+'#1f2937'
+'#6b7280'
+<code object Wizard at 0x000001F1F4414EA0, file "signal_portable_setup.py", line 68>
+'Wizard'
+<code object main at 0x000001F1F43FD990, file "signal_portable_setup.py", line 220>
+'__main__'
+('rel', 'str', 'return', 'Path')
+(False,)
+('silent', 'bool', 'return', 'bool')
+('return', 'None')

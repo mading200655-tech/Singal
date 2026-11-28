@@ -1,0 +1,8 @@
+{
+  "id": "signal",
+  "name": "Signal 便携插件（免安装桌面版）",
+  "version": "1.1.0",
+  "module": "signal_addon.py",
+  "platform": "Signal",
+  "description": "内置官方 Signal 8.36.0 便携运行时，无需在电脑上安装 Signal 桌面版；窗口直接嵌入 CrossBorder Desk，聊天数据保存在程序实例目录。"
+}
